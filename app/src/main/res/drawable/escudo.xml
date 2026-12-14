@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Escudo genérico (marcador). Reemplázalo por tu propio recurso con el mismo nombre. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp" android:height="96dp"
+    android:viewportWidth="96" android:viewportHeight="96">
+    <path android:fillColor="#FFFFFF" android:pathData="M12,8h72v44c0,22 -20,32 -36,38c-16,-6 -36,-16 -36,-38z"/>
+    <path android:fillColor="#004D98" android:pathData="M18,14h30v68c-14,-6 -30,-16 -30,-32z"/>
+    <path android:fillColor="#A50044" android:pathData="M48,14h30v36c0,16 -16,26 -30,32z"/>
+</vector>
